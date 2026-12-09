@@ -1,0 +1,20 @@
+[project]
+name = "ai-compute-systems-lab"
+version = "0.1.0"
+description = "Tensor & Memory Performance Lab (Stage 1: Math, NumPy, C++20, and CPU Memory)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

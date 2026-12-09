@@ -1,0 +1,42 @@
+[
+  {
+    "name": "cpp_null_load",
+    "dtype": "none",
+    "size": 0,
+    "warmup_runs": 3,
+    "measured_runs": 10,
+    "build_mode": "Release-or-RelWithDebInfo (NDEBUG)",
+    "compiler": "GCC 13.3.0",
+    "checksum": 1,
+    "stats": {
+      "count": 10,
+      "min_ns": 12,
+      "median_ns": 14,
+      "mean_ns": 19,
+      "p95_ns": 70,
+      "max_ns": 70,
+      "stddev_ns": 17.950549357115
+    },
+    "samples_ns": [70, 14, 15, 14, 14, 13, 14, 12, 12, 12]
+  },
+  {
+    "name": "cpp_min_array_sum",
+    "dtype": "float32",
+    "size": 262144,
+    "warmup_runs": 3,
+    "measured_runs": 10,
+    "build_mode": "Release-or-RelWithDebInfo (NDEBUG)",
+    "compiler": "GCC 13.3.0",
+    "checksum": 33521664,
+    "stats": {
+      "count": 10,
+      "min_ns": 99171,
+      "median_ns": 99194.5,
+      "mean_ns": 101063.4,
+      "p95_ns": 117021,
+      "max_ns": 117021,
+      "stddev_ns": 5612.25096849146
+    },
+    "samples_ns": [99184, 99326, 99197, 99174, 99171, 99209, 117021, 99970, 99192, 99190]
+  }
+]

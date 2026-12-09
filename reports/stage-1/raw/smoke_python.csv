@@ -1,0 +1,3 @@
+name,dtype,shape,warmup_runs,measured_runs,min_ns,median_ns,mean_ns,p95_ns,max_ns,stddev_ns,checksum,git_commit,timestamp_utc
+py_null_load,none,,3,10,48.00,51.50,97.60,257.00,257.00,82.30,1.0,a95edfe,2026-12-09T02:45:56.105010+00:00
+py_min_array_sum,float32_array,262144,3,10,989458.00,1090262.00,1084007.50,1189971.00,1189971.00,78955.42,33521664.0,a95edfe,2026-12-09T02:45:56.122863+00:00
